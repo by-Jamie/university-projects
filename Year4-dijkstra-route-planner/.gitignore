@@ -1,0 +1,9 @@
+.vs/
+*.vcxproj.user
+x64/
+Win32/
+Debug/
+Release/
+/MapLib/packages/
+/MapDemo/routes.txt
+/routes.txt

@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../MapDemo/MapDemo.vcxproj" Id="01c157f4-bae2-4ec6-885b-4022e0140c2e" />
+  <Project Path="../MapTests/MapTests.vcxproj" Id="285c440f-9115-4e35-a8a0-6dfc60442d39" />
+  <Project Path="MapLib.vcxproj" Id="89db3466-2895-443a-9d4c-01f8b8ea4e9d" />
+</Solution>
