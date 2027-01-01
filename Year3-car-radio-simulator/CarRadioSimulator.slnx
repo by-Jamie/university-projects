@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CarRadioStations/CarRadioStations.csproj" />
+  <Project Path="CarRadioStations.Tests/CarRadioStations.Tests.csproj" />
+</Solution>

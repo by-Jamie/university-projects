@@ -1,0 +1,37 @@
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local settings and Python environments
+.env
+.env.local
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated build output
+build/
+*.class
+*.o
+*.a
+*.so
+
+# ROS 2 workspace and standalone occupancy checks
+/install/
+/log/
+/building-occupancy-manager/install/
+/building-occupancy-manager/log/
+/building-occupancy-manager/domain_checks
+/building-occupancy-manager/domain_checks.exe
+
+# .NET test output
+/car-radio-simulator/**/TestResults/
+*.trx
+
+# Proteus user preferences
+*.pdsprj.*.workspace
